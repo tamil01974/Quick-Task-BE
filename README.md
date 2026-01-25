@@ -1,0 +1,2 @@
+- Install & setup postgresql from [https://www.w3schools.com/postgresql/postgresql_install.php]install, [https://www.youtube.com/watch?v=SBEtF7EfY6w]setup
+- right click and run the QuickTaskApplication.java in intellij community edition
